@@ -1,0 +1,84 @@
+:root {
+    --dark-bg: #0a0a0a;
+    --card-bg: #141414;
+    --warning-yellow: #ffcc00;
+}
+
+body {
+    background-color: var(--dark-bg);
+    color: #e0e0e0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Estética de Terminal / Industrial */
+.text-warning { color: var(--warning-yellow) !important; }
+.border-warning { border-color: var(--warning-yellow) !important; }
+
+.status-box {
+    font-size: 0.8rem;
+    background: #1a1a1a;
+    padding: 5px 15px;
+    border: 1px solid #333;
+    color: var(--warning-yellow);
+    border-radius: 4px;
+}
+
+.dot {
+    height: 8px;
+    width: 8px;
+    background-color: var(--warning-yellow);
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 5px;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0% { opacity: 1; box-shadow: 0 0 10px var(--warning-yellow); }
+    50% { opacity: 0.4; box-shadow: 0 0 0px var(--warning-yellow); }
+    100% { opacity: 1; box-shadow: 0 0 10px var(--warning-yellow); }
+}
+
+.news-card {
+    background: var(--card-bg);
+    border: 1px solid #333;
+    border-top: 3px solid var(--warning-yellow);
+    height: 100%;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.news-card:hover {
+    border-color: var(--warning-yellow);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+}
+
+.news-img {
+    height: 180px;
+    object-fit: cover;
+    filter: grayscale(30%);
+    border-bottom: 1px solid #333;
+}
+
+.card-body {
+    flex-grow: 1;
+    padding: 1.2rem;
+}
+
+.btn-download {
+    background: transparent;
+    color: var(--warning-yellow);
+    border: 1px solid var(--warning-yellow);
+    font-size: 0.8rem;
+    padding: 10px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.btn-download:hover {
+    background: var(--warning-yellow);
+    color: #000;
+}
